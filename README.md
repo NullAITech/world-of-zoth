@@ -5,12 +5,12 @@
 
 The public site header is **v2.6**. This tree is the v2.5 GhostByte edition plus the v04 title stills, the mood system, and the Android shell. Play it at [world-of-zoth.netlify.app](https://world-of-zoth.netlify.app/) and read the showcase at [zoth-tech.netlify.app/world](https://zoth-tech.netlify.app/world).
 
-[![Version](https://img.shields.io/badge/version-v2.5_ghostbyte_ai_edition-00d5ff?style=for-the-badge&logo=target)](https://github.com/1nc0gn30/world-of-zoth)
+[![Version](https://img.shields.io/badge/version-v2.5_ghostbyte_ai_edition-00d5ff?style=for-the-badge&logo=target)](https://github.com/NullAITech/world-of-zoth)
 [![Companion](https://img.shields.io/badge/guide-3d_ghostbyte_neural_vo-32ff85?style=for-the-badge)](https://nullai.tech/team)
-[![Districts](https://img.shields.io/badge/districts-20_playable_3d_worlds-10b981?style=for-the-badge)](https://github.com/1nc0gn30/world-of-zoth)
-[![Academy](https://img.shields.io/badge/null_academy-20_ai_%26_hermes_labs-f5b82e?style=for-the-badge)](https://github.com/1nc0gn30/world-of-zoth)
-[![Platform](https://img.shields.io/badge/platform-browser_%7C_android_apk-00f0ff?style=for-the-badge)](https://github.com/1nc0gn30/world-of-zoth)
-[![Offline](https://img.shields.io/badge/network-100%25_offline_zero_cdn-a855f7?style=for-the-badge)](https://github.com/1nc0gn30/world-of-zoth)
+[![Districts](https://img.shields.io/badge/districts-20_playable_3d_worlds-10b981?style=for-the-badge)](https://github.com/NullAITech/world-of-zoth)
+[![Academy](https://img.shields.io/badge/null_academy-20_ai_%26_hermes_labs-f5b82e?style=for-the-badge)](https://github.com/NullAITech/world-of-zoth)
+[![Platform](https://img.shields.io/badge/platform-browser_%7C_android_apk-00f0ff?style=for-the-badge)](https://github.com/NullAITech/world-of-zoth)
+[![Offline](https://img.shields.io/badge/network-100%25_offline_zero_cdn-a855f7?style=for-the-badge)](https://github.com/NullAITech/world-of-zoth)
 [![License](https://img.shields.io/badge/license-MIT-ec4899?style=for-the-badge)](LICENSE)
 
 <br/>
@@ -270,7 +270,7 @@ No install, node servers, or external internet connections required:
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/1nc0gn30/world-of-zoth.git
+   git clone https://github.com/NullAITech/world-of-zoth.git
    cd world-of-zoth
    ```
 2. Double-click **`world-of-zoth.html`** in any web browser (Chrome, Firefox, Brave, Safari, Edge).
